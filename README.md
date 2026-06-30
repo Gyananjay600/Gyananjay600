@@ -22,13 +22,13 @@ Currently deepening my expertise in **Spring Boot**, refining my **DSA** skills 
 ## Technical Skills
 
 **Languages**
-`Java` `SQL` `JavaScript` `Python`
+`Java` `JavaScript`  
 
 **Backend & Frameworks**
-`Spring Boot` `JDBC` `Servlets` `REST APIs`
+`Spring Boot` `JDBC` `SpringCore` `REST APIs` `Spring Data JPA` `Spring MVC` `Spring Security`
 
 **Database**
-`MySQL`
+`MySQL` `Hibernate`
 
 **Core Concepts**
 `OOP` `Collections Framework` `Multithreading` `Exception Handling` `Data Structures & Algorithms`
