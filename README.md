@@ -2,7 +2,7 @@
 
 # Gyananjay Sahoo
 
-**Java Backend Developer · B.Tech Final Year · GIET, Bhubaneswar**
+**Java Backend Development (Learning)· B.Tech Final Year · GIET, Bhubaneswar**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gyananjay-sahoo/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Gyananjay600)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:gyananjaysahoo8@gmail.com)
@@ -13,7 +13,7 @@
 
 ## About
 
-I'm a final-year B.Tech student specializing in Java backend development. My focus is on building clean, efficient server-side systems — from REST APIs to database-driven applications. I'm actively preparing for full-time roles as a Java / Backend Developer.
+I'm a final-year B.Tech student specializing in Java backend development. My focus is on building clean, efficient server-side systems — from REST APIs to database-driven applications. I'm actively preparing for full-time roles as a Java / Backend Developer/ Java Full stack Developer.
 
 Currently deepening my expertise in **Spring Boot**, refining my **DSA** skills for technical interviews, and building projects that reflect real-world engineering practices.
 
@@ -28,7 +28,7 @@ Currently deepening my expertise in **Spring Boot**, refining my **DSA** skills 
 `Spring Boot` `JDBC` `SpringCore` `REST APIs` `Spring Data JPA` `Spring MVC` `Spring Security`
 
 **Database**
-`MySQL` `Hibernate`
+`MySQL` `Hibernate(ORM) Framework`
 
 **Core Concepts**
 `OOP` `Collections Framework` `Multithreading` `Exception Handling` `Data Structures & Algorithms`
