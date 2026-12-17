@@ -11,7 +11,7 @@
 ## Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,mysql,postman,github,vscode&amp;perline=10" width="500" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, MySQL, Postman, GitHub, and VS Code">
+  <img src="./assets/tech-stack.svg" width="760" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, MySQL, Postman, GitHub, and VS Code">
 </p>
 
 | Area | Stack |
