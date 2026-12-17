@@ -47,10 +47,7 @@
 ## GitHub Contributions
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gyananjay600/Gyananjay600/profile-art/contributions-dark.svg">
-    <img src="https://raw.githubusercontent.com/Gyananjay600/Gyananjay600/profile-art/contributions-light.svg" alt="Animated GitHub contribution calendar for Gyananjay600">
-  </picture>
+  <img src="https://stats.pphat.top/graph?username=Gyananjay600&amp;theme=tokyonight&amp;animate=wave&amp;show_title=true&amp;show_total_contribution=true&amp;show_background=true" width="100%" alt="GitHub Contribution Graph for Gyananjay600">
 </p>
 
 ## Let's Connect
