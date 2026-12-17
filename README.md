@@ -12,11 +12,15 @@
 
 ---
 
-## About
+<p align="center">
+  <img src="./assets/profile-header.svg" width="960" alt="Gyananjay Sahoo · Full-stack development and AI engineering">
+</p>
 
-I build full-stack web applications at a startup, developing interfaces with **React and Next.js**, APIs with **Node.js and Express**, and data features with **MySQL**.
-
-My AI engineering work includes integrating **large language models (LLMs)**, using **retrieval-augmented generation (RAG)** to give models relevant context, and refining prompts for specific product tasks.
+<p align="center">
+  <a href="https://www.gyananjaysahoo.site/"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/gyananjay-sahoo/">LinkedIn</a> ·
+  <a href="mailto:gyananjaysahoo8@gmail.com">Email</a>
+</p>
 
 ## Technical Skills
 
