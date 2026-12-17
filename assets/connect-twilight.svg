@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="166" viewBox="0 0 840 166" role="img" aria-labelledby="title">
+  <title id="title">A meteor passes over a violet skyline at twilight</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#201b46"/><stop offset="1" stop-color="#636394"/>
+    </linearGradient>
+    <linearGradient id="trail">
+      <stop stop-color="#f3e6ff"/><stop offset="1" stop-color="#a5f3fc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="840" height="166" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .meteor { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .meteor { animation: pass 3.6s ease-out 1 both }
+    }
+    @keyframes pass {
+      0% { transform: translate(0,0); opacity: 0 }
+      23% { opacity: 1 }
+      70% { opacity: .85 }
+      100% { transform: translate(-220px,78px); opacity: 0 }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="166" fill="url(#sky)"/>
+    <circle cx="650" cy="64" r="34" fill="#faeccd"/>
+    <circle cx="650" cy="64" r="44" fill="#faeccd" opacity=".12"/>
+    <path d="M0 116 110 71l104 43 108-63 135 74 107-44 126 43 150-55v97H0z" fill="#474568"/>
+    <path d="M0 139l118-38 83 30 113-23 87 36 170-35 80 28 189-28v57H0z" fill="#30314f"/>
+    <path d="M0 151h44v-24h23v-13h24v24h16v-14h28v36h62v-18h30v-18h17v42H0zm524 15v-27h25v-18h36v21h36v-8h41v23h61v-38h35v-13h21v27h28v15h33v18z" fill="#171a32"/>
+    <path d="M52 136h5m20-13h5m35 11h6m105 1h7m324-5h6m9 0h4m57 12h7m92-12h6m19-14h7m16 26h6" stroke="#f8dba4" stroke-width="2" stroke-linecap="round"/>
+    <path d="M106 30h.1m78 22h.1m53-28h.1m118 13h.1m111 15h.1m99-17h.1m178 2h.1m47 27h.1" stroke="#f3e6ff" stroke-width="3" stroke-linecap="round"/>
+    <g class="meteor">
+      <path d="M749 38l68-24" stroke="url(#trail)" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="749" cy="38" r="2.8" fill="#fff8e8"/>
+    </g>
+  </g>
+</svg>
