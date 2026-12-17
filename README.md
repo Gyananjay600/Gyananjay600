@@ -14,9 +14,9 @@
 
 ## About
 
-I build full-stack web applications at a startup, working across **React and Next.js** interfaces, **Node.js and Express** APIs, and **MySQL** databases.
+I build full-stack web applications at a startup, developing interfaces with **React and Next.js**, APIs with **Node.js and Express**, and data features with **MySQL**.
 
-My AI engineering work includes connecting **large language models (LLMs)** to relevant data through **retrieval-augmented generation (RAG)** and refining prompts for specific application tasks.
+My AI engineering work includes integrating **large language models (LLMs)**, using **retrieval-augmented generation (RAG)** to give models relevant context, and refining prompts for specific product tasks.
 
 ## Technical Skills
 
@@ -36,7 +36,7 @@ My AI engineering work includes connecting **large language models (LLMs)** to r
 
 - Building **React and Next.js** features with TypeScript.
 - Developing **Node.js and Express** APIs backed by MySQL.
-- Integrating **LLMs** into applications and using **RAG** to give them relevant context.
+- Integrating **LLMs and RAG** into application workflows.
 
 ## Featured Projects
 
@@ -63,7 +63,7 @@ My AI engineering work includes connecting **large language models (LLMs)** to r
 </p>
 
 <p align="center">
-  <a href="https://my-identity-portfolio.vercel.app/">View my portfolio</a>
+  <a href="https://www.gyananjaysahoo.site/"><strong>View my portfolio</strong></a>
 </p>
 
 <p align="center">
