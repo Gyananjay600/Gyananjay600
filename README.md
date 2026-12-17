@@ -1,11 +1,12 @@
 <div align="center">
 
+<img src="./assets/portrait.jpg" width="184" alt="Portrait of Gyananjay Sahoo">
+
 # Gyananjay Sahoo
 
-**Java Backend Development (Learning)· B.Tech Final Year · GIET, Bhubaneswar**
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gyananjay-sahoo/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Gyananjay600)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:gyananjaysahoo8@gmail.com)
+**Full-Stack Development · AI Engineering**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=1800&amp;pause=950&amp;color=8B6FDD&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=515&amp;height=44&amp;lines=React+%2B+Next.js;Node.js+%2B+Express+%2B+MySQL;LLMs+%2B+RAG+%2B+Prompt+Engineering" width="515" alt="React and Next.js · Node.js, Express and MySQL · LLMs, RAG and Prompt Engineering">
 
 </div>
 
@@ -13,46 +14,58 @@
 
 ## About
 
-I'm a final-year B.Tech student specializing in Java backend development. My focus is on building clean, efficient server-side systems — from REST APIs to database-driven applications. I'm actively preparing for full-time roles as a Java / Backend Developer/ Java Full stack Developer.
+I build full-stack web applications at a startup, working across **React and Next.js** interfaces, **Node.js and Express** APIs, and **MySQL** databases.
 
-Currently deepening my expertise in **Spring Boot**, refining my **DSA** skills for technical interviews, and building projects that reflect real-world engineering practices.
-
----
+My AI engineering work includes connecting **large language models (LLMs)** to relevant data through **retrieval-augmented generation (RAG)** and refining prompts for specific application tasks.
 
 ## Technical Skills
 
-**Languages**
-`Java` `JavaScript`  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,mysql,postman,github,vscode&amp;perline=10" width="500" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, MySQL, Postman, GitHub, and VS Code">
+</p>
 
-**Backend & Frameworks**
-`Spring Boot` `JDBC` `SpringCore` `REST APIs` `Spring Data JPA` `Spring MVC` `Spring Security`
-
-**Database**
-`MySQL` `Hibernate(ORM) Framework`
-
-**Core Concepts**
-`OOP` `Collections Framework` `Multithreading` `Exception Handling` `Data Structures & Algorithms`
-
-**Tools & Platforms**
-`Git & GitHub` `IntelliJ IDEA` `VS Code`
-
----
+| Area | Stack |
+| --- | --- |
+| Languages | `TypeScript` `JavaScript` |
+| Frontend | `React` `Next.js` |
+| Backend & Data | `Node.js` `Express` `REST APIs` `MySQL` |
+| AI Engineering | `LLMs` `RAG` `Prompt Engineering` |
+| Developer Tools | `Postman` `GitHub` `VS Code` |
 
 ## Currently Working On
 
-- Building **MVC-based web applications** with Spring Boot — controllers, service layers, REST APIs
-- Integrating **Spring Data JPA + Hibernate** for ORM, entity mapping, and database operations
-- Using **Lombok** to write cleaner, boilerplate-free Java code
-- Exploring **Spring Security** basics — authentication, authorization, and session management
-- Experimenting with **AI API integration** (OpenAI / Gemini) into Java backend services
-- Sharpening **DSA** in Java — Trees, Graphs, Dynamic Programming for interview prep
+- Building **React and Next.js** features with TypeScript.
+- Developing **Node.js and Express** APIs backed by MySQL.
+- Integrating **LLMs** into applications and using **RAG** to give them relevant context.
 
----
+## Featured Projects
+
+- [**AutoGuard AI**](https://github.com/Gyananjay600/autoguard-ai) — Fleet diagnostics that combine vehicle telemetry with retrieval over service documents.
+- [**Flood Detection System**](https://github.com/Gyananjay600/Flood_Detection_System) — A sensor-to-dashboard pipeline for explainable flood-risk assessments.
+
+## GitHub Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gyananjay600/Gyananjay600/profile-art/contributions-dark.svg">
+    <img src="https://raw.githubusercontent.com/Gyananjay600/Gyananjay600/profile-art/contributions-light.svg" alt="Animated GitHub contribution calendar for Gyananjay600">
+  </picture>
+</p>
 
 ## Let's Connect
 
-I'm open to **internships**, **entry-level roles**, and **collaborative projects** in Java/Backend development.
+<p align="center">
+  <a href="https://github.com/Gyananjay600"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/gyananjay-sahoo/"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:gyananjaysahoo8@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email"></a>
+</p>
 
-📧 [gyananjaysahoo8@gmail.com](mailto:gyananjaysahoo8@gmail.com)  
-💼 [linkedin.com/in/gyananjay-sahoo](https://www.linkedin.com/in/gyananjay-sahoo/)  
-🐙 [github.com/Gyananjay600](https://github.com/Gyananjay600)
+<p align="center">
+  <a href="https://my-identity-portfolio.vercel.app/">View my portfolio</a>
+</p>
+
+<p align="center">
+  <img src="./assets/connect-twilight.svg" width="680" alt="An animated meteor passing over a violet skyline">
+</p>
