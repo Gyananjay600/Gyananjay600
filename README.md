@@ -1,17 +1,3 @@
-<div align="center">
-
-<img src="./assets/portrait.jpg" width="184" alt="Portrait of Gyananjay Sahoo">
-
-# Gyananjay Sahoo
-
-**Full-Stack Development · AI Engineering**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=1800&amp;pause=950&amp;color=8B6FDD&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=515&amp;height=44&amp;lines=React+%2B+Next.js;Node.js+%2B+Express+%2B+MySQL;LLMs+%2B+RAG+%2B+Prompt+Engineering" width="515" alt="React and Next.js · Node.js, Express and MySQL · LLMs, RAG and Prompt Engineering">
-
-</div>
-
----
-
 <p align="center">
   <img src="./assets/profile-header.svg" width="960" alt="Gyananjay Sahoo · Full-stack development and AI engineering">
 </p>
