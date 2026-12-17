@@ -33,6 +33,17 @@
 - [**AutoGuard AI**](https://github.com/Gyananjay600/autoguard-ai) — Fleet diagnostics that combine vehicle telemetry with retrieval over service documents.
 - [**Flood Detection System**](https://github.com/Gyananjay600/Flood_Detection_System) — A sensor-to-dashboard pipeline for explainable flood-risk assessments.
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://stats.pphat.top/badges?username=Gyananjay600&amp;name=visitors,repositories,total-stars,total-commits,followers&amp;theme=ocean,galaxy,aurora&amp;padding=10" alt="GitHub profile badges for Gyananjay600">
+</p>
+
+<p align="center">
+  <img src="https://stats.pphat.top/stats?username=Gyananjay600&amp;theme=tokyonight&amp;avatar_mode=radar&amp;data_border_style=frame&amp;data_border_frame=out&amp;show_icons=true" width="49%" alt="GitHub Stats for Gyananjay600">
+  <img src="https://stats.pphat.top/languages?username=Gyananjay600&amp;theme=tokyonight&amp;type=card&amp;show_info=true&amp;info_outline=frame" width="49%" alt="Top Languages for Gyananjay600">
+</p>
+
 ## GitHub Contributions
 
 <p align="center">
