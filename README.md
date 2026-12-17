@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="960" alt="Gyananjay Sahoo · Full-stack development and AI engineering">
+  <a href="https://www.gyananjaysahoo.site/" title="Gyananjay Sahoo — Full-Stack Developer &amp; AI Engineer (@Gyananjay600)">
+    <img src="./assets/profile-header.svg" width="900" alt="Gyananjay Sahoo · Full-stack development and AI engineering">
+  </a>
 </p>
 
 <p align="center">
@@ -13,14 +15,6 @@
 <p align="center">
   <img src="./assets/tech-stack.svg" width="760" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, MySQL, Postman, GitHub, and VS Code">
 </p>
-
-| Area | Stack |
-| --- | --- |
-| Languages | `TypeScript` `JavaScript` |
-| Frontend | `React` `Next.js` |
-| Backend & Data | `Node.js` `Express` `REST APIs` `MySQL` |
-| AI Engineering | `LLMs` `RAG` `Prompt Engineering` |
-| Developer Tools | `Postman` `GitHub` `VS Code` |
 
 ## Currently Working On
 
@@ -47,7 +41,7 @@
 ## GitHub Contributions
 
 <p align="center">
-  <img src="https://stats.pphat.top/graph?username=Gyananjay600&amp;theme=tokyonight&amp;animate=wave&amp;show_title=true&amp;show_total_contribution=true&amp;show_background=true" width="100%" alt="GitHub Contribution Graph for Gyananjay600">
+  <img src="https://stats.pphat.top/graph?username=Gyananjay600&amp;theme=tokyonight&amp;animate=wave&amp;show_title=true&amp;show_total_contribution=false&amp;show_background=false" width="740" alt="GitHub Contribution Graph for Gyananjay600">
 </p>
 
 ## Let's Connect
