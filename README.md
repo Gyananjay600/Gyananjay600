@@ -1,63 +1,99 @@
-<p align="center">
-  <a href="https://www.gyananjaysahoo.site/" title="Gyananjay Sahoo — Full-Stack Developer &amp; AI Engineer (@Gyananjay600)">
-    <img src="./assets/profile-header.svg" width="900" alt="Gyananjay Sahoo · Full-stack development and AI engineering">
+<div align="center">
+  <a href="https://www.gyananjaysahoo.site/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/svg/hero-mobile.svg">
+      <img src="./assets/svg/hero-banner.svg" width="100%" alt="Gyananjay Sahoo — Full-Stack Developer and AI Engineer. I build apps with React, Next.js and Node.js and connect AI assistants to documents with RAG.">
+    </picture>
   </a>
-</p>
+</div>
+
+<div align="center">
+  <a href="https://www.gyananjaysahoo.site/"><picture><source media="(max-width: 1260px)" srcset="./assets/svg/link-portfolio-mobile.svg"><img src="./assets/svg/link-portfolio.svg" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/gyananjay-sahoo/"><picture><source media="(max-width: 1260px)" srcset="./assets/svg/link-linkedin-mobile.svg"><img src="./assets/svg/link-linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:gyananjaysahoo8@gmail.com"><picture><source media="(max-width: 1260px)" srcset="./assets/svg/link-email-mobile.svg"><img src="./assets/svg/link-email.svg" alt="Email Gyananjay"></picture></a>
+  <a href="https://www.gyananjaysahoo.site/#resume"><picture><source media="(max-width: 1260px)" srcset="./assets/svg/link-resume-mobile.svg"><img src="./assets/svg/link-resume.svg" alt="Résumé"></picture></a>
+</div>
 
 <p align="center">
-  <a href="https://www.gyananjaysahoo.site/"><strong>Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/gyananjay-sahoo/">LinkedIn</a> ·
-  <a href="mailto:gyananjaysahoo8@gmail.com">Email</a>
+  <a href="#projects">Projects</a> ·
+  <a href="#internships--experience">Experience</a> ·
+  <a href="#tech-stack">Stack</a> ·
+  <a href="#github-overview">GitHub</a>
 </p>
 
-## Technical Skills
+## Projects
+
+<div align="center">
+  <a href="https://stowrelay.vercel.app/"><img src="./assets/svg/project-stowrelay.svg" width="410" alt="Open StowRelay, a TypeScript app for field crews. Save work orders, checklists and notes offline and sync changes without duplicates when service returns."></a>
+  <a href="https://win-drop-jmi9.vercel.app/"><img src="./assets/svg/project-windrop.svg" width="410" alt="Open WinDrop, a JavaScript app for peer-to-peer transfers over Wi-Fi. Pair by QR code or PIN to send files, folders and clipboard text directly."></a>
+</div>
+
+## Internships & Experience
+
+<div align="center">
+  <a href="https://practomind.com/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/svg/exp-practomind-mobile.svg">
+      <img src="./assets/svg/exp-practomind.svg" width="100%" alt="PractoMind · Software Engineer Trainee · Dec 2026 – Present. I build web interfaces and backend services for fintech applications.">
+    </picture>
+  </a>
+  <a href="https://qlith.com/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/svg/exp-qlith-mobile.svg">
+      <img src="./assets/svg/exp-qlith.svg" width="100%" alt="Qlith Innovation Pvt. Ltd. · MERN Stack Intern · Jun – Aug 2026. Built React views with Vite, Node.js and Express APIs, MongoDB and JWT authentication.">
+    </picture>
+  </a>
+  <a href="https://technohacks.co.in/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/svg/exp-technohacks-mobile.svg">
+      <img src="./assets/svg/exp-technohacks.svg" width="100%" alt="TechnoHacks Solutions Pvt. Ltd. · Java Development Intern · Nov 2025. Built a Java command-line app to create, edit and track tasks.">
+    </picture>
+  </a>
+</div>
+
+<details>
+  <summary>Additional training at CTTC Bhubaneswar</summary>
+  <a href="https://www.cttc.gov.in/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/svg/exp-cttc-mobile.svg">
+      <img src="./assets/svg/exp-cttc.svg" width="100%" alt="Central Tool Room &amp; Training Centre, Bhubaneswar · Technical Trainee. Core Java, multithreading and JDBC in July 2024, then data analytics with Python, SQL, Excel and Tableau in June 2025.">
+    </picture>
+  </a>
+</details>
+
+## Tech Stack
+
+<div align="center">
+  <a href="https://www.gyananjaysahoo.site/#stack"><img src="./assets/tech-stack.png" width="100%" alt="Java, JavaScript, Python, TypeScript, React, Next.js, Tailwind CSS, Vite, Spring Boot, Node.js, Express, MongoDB, MySQL, OpenAI, Docker, Git, GitHub, Postman and VS Code"></a>
+</div>
+
+<details>
+  <summary>View full stack list</summary>
+
+**Frontend**<br>
+![React](./assets/badges/react.svg) ![Next.js](./assets/badges/nextdotjs.svg) ![TypeScript](./assets/badges/typescript.svg) ![JavaScript](./assets/badges/javascript.svg) ![Vite](./assets/badges/vite.svg) ![Tailwind CSS](./assets/badges/tailwindcss.svg)
+
+**Backend & DB**<br>
+![Java](./assets/badges/openjdk.svg) ![Spring Boot](./assets/badges/springboot.svg) ![Node.js](./assets/badges/nodedotjs.svg) ![Express](./assets/badges/express.svg) ![MongoDB](./assets/badges/mongodb.svg) ![MySQL](./assets/badges/mysql.svg)
+
+**AI Systems**<br>
+![Python](./assets/badges/python.svg) ![OpenAI](./assets/badges/openai.svg) · LLMs · Retrieval-augmented generation (RAG)
+
+**Tooling**<br>
+![Git](./assets/badges/git.svg) ![GitHub](./assets/badges/github.svg) ![Docker](./assets/badges/docker.svg) ![Postman](./assets/badges/postman.svg) ![VS Code](./assets/badges/visualstudiocode.svg)
+
+</details>
+
+## GitHub Overview
+
+<div align="center">
+  <a href="https://github.com/Gyananjay600?tab=repositories"><img src="./assets/svg/github-stats.svg" width="410" alt="GitHub stats for the past year’s commits, public non-fork repositories, stars and followers"></a>
+  <a href="https://github.com/Gyananjay600?tab=repositories"><img src="./assets/svg/top-langs.svg" width="410" alt="Relative share of Java, JavaScript and Python by bytes across public non-fork repositories"></a>
+  <a href="https://github.com/Gyananjay600#js-contribution-activity"><picture><source media="(max-width: 640px)" srcset="./assets/svg/contributions-mobile.svg"><img src="./assets/svg/contributions.svg" width="100%" alt="Daily GitHub contributions and active days over the past year"></picture></a>
+</div>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="760" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, MySQL, Postman, GitHub, and VS Code">
-</p>
-
-## Currently Working On
-
-- Building **React and Next.js** features with TypeScript.
-- Developing **Node.js and Express** APIs backed by MySQL.
-- Integrating **LLMs and RAG** into application workflows.
-
-## Featured Projects
-
-- [**AutoGuard AI**](https://github.com/Gyananjay600/autoguard-ai) — Fleet diagnostics that combine vehicle telemetry with retrieval over service documents.
-- [**Flood Detection System**](https://github.com/Gyananjay600/Flood_Detection_System) — A sensor-to-dashboard pipeline for explainable flood-risk assessments.
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://stats.pphat.top/badges?username=Gyananjay600&amp;name=visitors,repositories,total-stars,total-commits,followers&amp;theme=ocean,galaxy,aurora&amp;padding=10" alt="GitHub profile badges for Gyananjay600">
-</p>
-
-<p align="center">
-  <img src="https://stats.pphat.top/stats?username=Gyananjay600&amp;theme=tokyonight&amp;avatar_mode=radar&amp;data_border_style=frame&amp;data_border_frame=out&amp;show_icons=true" width="49%" alt="GitHub Stats for Gyananjay600">
-  <img src="https://stats.pphat.top/languages?username=Gyananjay600&amp;theme=tokyonight&amp;type=card&amp;show_info=true&amp;info_outline=frame" width="49%" alt="Top Languages for Gyananjay600">
-</p>
-
-## GitHub Contributions
-
-<p align="center">
-  <img src="https://stats.pphat.top/graph?username=Gyananjay600&amp;theme=tokyonight&amp;animate=wave&amp;show_title=true&amp;show_total_contribution=false&amp;show_background=false" width="740" alt="GitHub Contribution Graph for Gyananjay600">
-</p>
-
-## Let's Connect
-
-<p align="center">
-  <a href="https://github.com/Gyananjay600"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/gyananjay-sahoo/"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn"></a>
-  &nbsp;&nbsp;
-  <a href="mailto:gyananjaysahoo8@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.gyananjaysahoo.site/"><strong>View my portfolio</strong></a>
-</p>
-
-<p align="center">
-  <img src="./assets/connect-twilight.svg" width="680" alt="An animated meteor passing over a violet skyline">
+  <a href="https://www.gyananjaysahoo.site/"><img src="./assets/logos/portfolio.png" height="20" alt=""> Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/gyananjay-sahoo/"><img src="./assets/logos/linkedin.png" height="20" alt=""> LinkedIn</a>
 </p>

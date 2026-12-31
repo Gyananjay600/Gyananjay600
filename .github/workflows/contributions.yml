@@ -1,4 +1,4 @@
-name: Update animated contributions
+name: Refresh profile activity
 
 on:
   workflow_dispatch:
@@ -13,6 +13,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  overview:
+    if: github.repository == 'Gyananjay600/Gyananjay600'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - name: Read public repository data and the contribution calendar
+        run: node scripts/refresh-stats.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Refresh the overview if activity changed
+        run: |
+          node scripts/build-assets.mjs
+          git add assets/activity.json assets/svg/{github-stats,top-langs,contributions,contributions-mobile}.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh GitHub activity"
+            git push
+          fi
+
   animate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -22,8 +46,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/contributions-light.svg?palette=github-light&color_snake=%236D4DC5
-            dist/contributions-dark.svg?palette=github-dark&color_snake=%23C4B5FD
+            dist/contributions-light.svg?palette=github-light&color_snake=%23058157
+            dist/contributions-dark.svg?palette=github-dark&color_snake=%2334D399
 
       - name: Publish the images to the profile-art branch
         uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
